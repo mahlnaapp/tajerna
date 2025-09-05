@@ -1,0 +1,23 @@
+# Flutter/Dart
+build/
+*.lock
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+.idea/
+.vscode/
+
+# iOS
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/Debug.xcconfig
+ios/Flutter/Release.xcconfig
+
+# Android
+*.iml
+.gradle/
+local.properties
